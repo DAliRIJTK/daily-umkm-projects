@@ -1,0 +1,15 @@
+{
+  "owner": "DAliRIJTK",
+  "updated_at": "2026-11-24",
+  "projects": [
+    {
+      "date": "2026-11-24",
+      "track": "Data Engineering",
+      "name": "umkm-kas-margin-etl",
+      "repo_url": "https://github.com/DAliRIJTK/umkm-kas-margin-etl",
+      "design_url": "https://www.figma.com/board/NW0dP6bqcov9fC3DYodl16",
+      "tests_passed": "8/8 unittest OK",
+      "summary": "Normalisasi ekspor transaksi kotor, karantina anomali, rekonsiliasi Tunai/QRIS/Transfer, dan analisis margin harian UMKM."
+    }
+  ]
+}
