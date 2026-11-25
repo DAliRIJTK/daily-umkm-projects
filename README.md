@@ -7,6 +7,7 @@ Katalog proyek harian untuk solusi praktis UMKM Indonesia — dikerjakan dengan 
 | Tanggal | Track | Proyek | Solusi UMKM | Desain Figma / FigJam | Status Tes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-11-24 | Data Engineering | [umkm-kas-margin-etl](https://github.com/DAliRIJTK/umkm-kas-margin-etl) | Normalisasi ekspor transaksi kotor, karantina anomali, rekonsiliasi Tunai/QRIS/Transfer, & hitung margin harian per SKU (Python stdlib + SQLite lokal) | [Flow State & Physical ERD](https://www.figma.com/board/NW0dP6bqcov9fC3DYodl16) | 8/8 `unittest` lulus (`0.323s`) + CLI smoke test |
+| 2026-11-25 | Web Development | [umkm-laundry-kasir](https://github.com/DAliRIJTK/umkm-laundry-kasir) | Web kasir laundry kiloan/satuan, antrean & gerbang pelunasan, rekap kas Tunai/QRIS/Transfer, & pelacak status publik `/track` (Node.js 22 + SQLite lokal) | [UI & Design System](https://www.figma.com/design/FX4WJtTvwhqv3p1vwrbSHA) · [Flow, ERD & Arsitektur](https://www.figma.com/board/7fQLodoePW6RCyqNiWfHLG) | 23/23 `node --test` lulus + QA browser (`1440px` & `390px`) |
 
 ## Pola Pengerjaan Harian
 1. **Rencana Awal & Analisis Sistem**: Rumusan masalah UMKM, perbandingan aplikasi serupa, analisis aktor, & diagram flow state.

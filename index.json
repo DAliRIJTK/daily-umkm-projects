@@ -1,6 +1,6 @@
 {
   "owner": "DAliRIJTK",
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-11-25",
   "projects": [
     {
       "date": "2026-11-24",
@@ -10,6 +10,16 @@
       "design_url": "https://www.figma.com/board/NW0dP6bqcov9fC3DYodl16",
       "tests_passed": "8/8 unittest OK",
       "summary": "Normalisasi ekspor transaksi kotor, karantina anomali, rekonsiliasi Tunai/QRIS/Transfer, dan analisis margin harian UMKM."
+    },
+    {
+      "date": "2026-11-25",
+      "track": "Web Development",
+      "name": "umkm-laundry-kasir",
+      "repo_url": "https://github.com/DAliRIJTK/umkm-laundry-kasir",
+      "design_url": "https://www.figma.com/design/FX4WJtTvwhqv3p1vwrbSHA",
+      "figjam_url": "https://www.figma.com/board/7fQLodoePW6RCyqNiWfHLG",
+      "tests_passed": "23/23 node --test OK + Browser QA OK",
+      "summary": "Web kasir laundry kiloan/satuan (Node.js 22 + SQLite terisolasi) dengan PIN scrypt/HMAC, gerbang pelunasan sebelum diambil, rekap kas harian, dan pelacak status publik /track."
     }
   ]
 }
