@@ -1,6 +1,6 @@
 {
   "owner": "DAliRIJTK",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-11-26",
   "projects": [
     {
       "date": "2026-11-24",
@@ -20,6 +20,15 @@
       "figjam_url": "https://www.figma.com/board/7fQLodoePW6RCyqNiWfHLG",
       "tests_passed": "23/23 node --test OK + Browser QA OK",
       "summary": "Web kasir laundry kiloan/satuan (Node.js 22 + SQLite terisolasi) dengan PIN scrypt/HMAC, gerbang pelunasan sebelum diambil, rekap kas harian, dan pelacak status publik /track."
+    },
+    {
+      "date": "2026-11-26",
+      "track": "Mobile Engineering",
+      "name": "umkm-bengkel-servis",
+      "repo_url": "https://github.com/DAliRIJTK/umkm-bengkel-servis",
+      "design_url": "https://github.com/DAliRIJTK/umkm-bengkel-servis/blob/main/docs/design/design.figcraft",
+      "tests_passed": "21/21 flutter test OK + dart analyze OK",
+      "summary": "Aplikasi Flutter BengkelKu untuk kasir bengkel motor independen dengan antrean Work Order, stok sparepart atomik, gerbang pelunasan, PIN Admin PBKDF2-HMAC-SHA256, dan rekap kas harian."
     }
   ]
 }
