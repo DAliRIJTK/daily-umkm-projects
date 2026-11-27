@@ -1,6 +1,6 @@
 {
   "owner": "DAliRIJTK",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-27",
   "projects": [
     {
       "date": "2026-11-24",
@@ -29,6 +29,25 @@
       "design_url": "https://github.com/DAliRIJTK/umkm-bengkel-servis/blob/main/docs/design/design.figcraft",
       "tests_passed": "21/21 flutter test OK + dart analyze OK",
       "summary": "Aplikasi Flutter BengkelKu untuk kasir bengkel motor independen dengan antrean Work Order, stok sparepart atomik, gerbang pelunasan, PIN Admin PBKDF2-HMAC-SHA256, dan rekap kas harian."
+    },
+    {
+      "date": "2026-11-27",
+      "track": "Web Development",
+      "sector": "Kuliner - Katering Harian, Nasi Kotak & Snack Box Acara UMKM",
+      "stack": [
+        "Next.js 15",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "PGlite",
+        "PostgreSQL 16 Blueprint",
+        "Vitest",
+        "FigCraft"
+      ],
+      "name": "umkm-katering-po",
+      "repo_url": "https://github.com/DAliRIJTK/umkm-katering-po",
+      "design_url": "https://github.com/DAliRIJTK/umkm-katering-po/blob/main/docs/design/design.figcraft",
+      "tests_passed": "30/30 vitest OK + typecheck OK + next build OK + Browser QA OK",
+      "summary": "Web manajemen pre-order katering DapurRantang (Next.js 15 + PGlite embedded PostgreSQL) dengan katalog & kalkulator DP, pelacak /lacak, kunci kapasitas harian dapur, gerbang DP 30% & pelunasan 100%, agregasi daftar belanja BOM otomatis, serta Admin PIN scrypt/HMAC."
     }
   ]
 }
