@@ -1,6 +1,6 @@
 {
   "owner": "DAliRIJTK",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-28",
   "projects": [
     {
       "date": "2026-11-24",
@@ -48,6 +48,23 @@
       "design_url": "https://github.com/DAliRIJTK/umkm-katering-po/blob/main/docs/design/design.figcraft",
       "tests_passed": "30/30 vitest OK + typecheck OK + next build OK + Browser QA OK",
       "summary": "Web manajemen pre-order katering DapurRantang (Next.js 15 + PGlite embedded PostgreSQL) dengan katalog & kalkulator DP, pelacak /lacak, kunci kapasitas harian dapur, gerbang DP 30% & pelunasan 100%, agregasi daftar belanja BOM otomatis, serta Admin PIN scrypt/HMAC."
+    },
+    {
+      "date": "2026-11-28",
+      "track": "Mobile Engineering",
+      "sector": "Energi & Air Minum Rumah Tangga - Depot Air Isi Ulang & Pangkalan LPG UMKM",
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Event-Sourced NDJSON WAL (SHA-256)",
+        "Firebase Auth & Firestore Emulator Blueprint",
+        "FigCraft"
+      ],
+      "name": "umkm-depot-galon-lpg",
+      "repo_url": "https://github.com/DAliRIJTK/umkm-depot-galon-lpg",
+      "design_url": "https://github.com/DAliRIJTK/umkm-depot-galon-lpg/blob/main/docs/design/design.figcraft",
+      "tests_passed": "17/17 flutter test OK + dart analyze OK (WCAG Light/Dark, 1.6x, Landscape)",
+      "summary": "Aplikasi mobile Flutter TirtaGas untuk depot air isi ulang & pangkalan LPG UMKM dengan append-only WAL SHA-256 hash-chained, kekekalan aset wadah, gerbang tutup shift kurir, kontrol limit piutang warung & WA, PIN Admin PBKDF2-HMAC-SHA256, serta blueprint Firebase Local Emulator."
     }
   ]
 }
