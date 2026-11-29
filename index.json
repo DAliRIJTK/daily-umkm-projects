@@ -1,6 +1,6 @@
 {
   "owner": "DAliRIJTK",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "projects": [
     {
       "date": "2026-11-24",
@@ -65,6 +65,26 @@
       "design_url": "https://github.com/DAliRIJTK/umkm-depot-galon-lpg/blob/main/docs/design/design.figcraft",
       "tests_passed": "17/17 flutter test OK + dart analyze OK (WCAG Light/Dark, 1.6x, Landscape)",
       "summary": "Aplikasi mobile Flutter TirtaGas untuk depot air isi ulang & pangkalan LPG UMKM dengan append-only WAL SHA-256 hash-chained, kekekalan aset wadah, gerbang tutup shift kurir, kontrol limit piutang warung & WA, PIN Admin PBKDF2-HMAC-SHA256, serta blueprint Firebase Local Emulator."
+    },
+    {
+      "date": "2026-11-29",
+      "track": "Web Development",
+      "sector": "Tekstil & Garmen - Konveksi Seragam, Kaos Komunitas & Sablon Custom UMKM",
+      "stack": [
+        "Laravel 13",
+        "PHP 8.3",
+        "Tailwind CSS v4",
+        "Eloquent ORM",
+        "SQLite Lokal",
+        "MySQL 8.4 / PostgreSQL 16 Blueprint",
+        "PHPUnit",
+        "FigCraft"
+      ],
+      "name": "umkm-konveksi-spk",
+      "repo_url": "https://github.com/DAliRIJTK/umkm-konveksi-spk",
+      "design_url": "https://github.com/DAliRIJTK/umkm-konveksi-spk/blob/main/docs/design/design.figcraft",
+      "tests_passed": "14/14 PHPUnit OK + 14/14 run_suite.php OK + 5/5 sandbox_smoke OK + Browser QA OK",
+      "summary": "Web manajemen SPK konveksi & sablon custom PolaKarya (Laravel 13 + Tailwind v4 + SQLite lokal) dengan kalkulator tarif tier & matriks ukuran S-3XL, pelacak aman /lacak, gerbang DP 50% + stok kain atomik, gerbang QC & pelunasan 100%, serta autentikasi PIN STAFF/ADMIN dengan pencabutan sesi epoch."
     }
   ]
 }
