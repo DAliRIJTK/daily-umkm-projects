@@ -1,6 +1,6 @@
 {
   "owner": "DAliRIJTK",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "projects": [
     {
       "date": "2026-11-24",
@@ -85,6 +85,23 @@
       "design_url": "https://github.com/DAliRIJTK/umkm-konveksi-spk/blob/main/docs/design/design.figcraft",
       "tests_passed": "14/14 PHPUnit OK + 14/14 run_suite.php OK + 5/5 sandbox_smoke OK + Browser QA OK",
       "summary": "Web manajemen SPK konveksi & sablon custom PolaKarya (Laravel 13 + Tailwind v4 + SQLite lokal) dengan kalkulator tarif tier & matriks ukuran S-3XL, pelacak aman /lacak, gerbang DP 50% + stok kain atomik, gerbang QC & pelunasan 100%, serta autentikasi PIN STAFF/ADMIN dengan pencabutan sesi epoch."
+    },
+    {
+      "date": "2026-11-30",
+      "track": "Mobile Engineering",
+      "sector": "Kesehatan & Farmasi Ritel - Apotek Rakyat & Toko Obat Berizin UMKM",
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Partitioned Table-Store (CAS) + CRC32 Stock Journal",
+        "MongoDB 7 Replica Set Blueprint",
+        "FigCraft"
+      ],
+      "name": "umkm-apotek-fefo",
+      "repo_url": "https://github.com/DAliRIJTK/umkm-apotek-fefo",
+      "design_url": "https://github.com/DAliRIJTK/umkm-apotek-fefo/blob/main/docs/design/design.figcraft",
+      "tests_passed": "22/22 flutter test OK + dart analyze OK (WCAG Light/Dark, 1.6x, 800x600 Rail, Landscape 667x375)",
+      "summary": "Aplikasi mobile Flutter ObatSaku untuk kasir FEFO dan kartu stok apotek rakyat UMKM: alokasi batch otomatis FEFO dengan blokir mutlak obat kedaluwarsa, konversi multi-satuan (tablet/strip/box), gerbang resep Obat Keras dan alergi pasien, partisi atomik ber-lock + jurnal CRC32, PIN bertingkat PBKDF2-HMAC-SHA256 persisten, serta blueprint MongoDB 7."
     }
   ]
 }
