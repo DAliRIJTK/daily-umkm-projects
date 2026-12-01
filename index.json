@@ -1,6 +1,6 @@
 {
   "owner": "DAliRIJTK",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "projects": [
     {
       "date": "2026-11-24",
@@ -102,6 +102,27 @@
       "design_url": "https://github.com/DAliRIJTK/umkm-apotek-fefo/blob/main/docs/design/design.figcraft",
       "tests_passed": "22/22 flutter test OK + dart analyze OK (WCAG Light/Dark, 1.6x, 800x600 Rail, Landscape 667x375)",
       "summary": "Aplikasi mobile Flutter ObatSaku untuk kasir FEFO dan kartu stok apotek rakyat UMKM: alokasi batch otomatis FEFO dengan blokir mutlak obat kedaluwarsa, konversi multi-satuan (tablet/strip/box), gerbang resep Obat Keras dan alergi pasien, partisi atomik ber-lock + jurnal CRC32, PIN bertingkat PBKDF2-HMAC-SHA256 persisten, serta blueprint MongoDB 7."
+    },
+    {
+      "date": "2026-12-01",
+      "track": "Web Development",
+      "sector": "Bahan Bangunan & Konstruksi Ritel - Toko Bangunan & Suplai Proyek UMKM",
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Vite 6",
+        "Node.js 22 API",
+        "SQLite Lokal (node:sqlite)",
+        "MongoDB 7 Blueprint",
+        "Vitest",
+        "FigCraft"
+      ],
+      "name": "umkm-toko-bangunan",
+      "repo_url": "https://github.com/DAliRIJTK/umkm-toko-bangunan",
+      "design_url": "https://github.com/DAliRIJTK/umkm-toko-bangunan/blob/main/docs/design/design.figcraft",
+      "tests_passed": "21/21 Vitest OK + typecheck OK + vite build OK + Chrome QA OK (1440px & 390px)",
+      "summary": "Web kasir material & suplai proyek Toko Bangunan NotaBangun (React 19 + TS + Tailwind v4 + Node.js 22 API + SQLite lokal + blueprint MongoDB 7) dengan kalkulator konversi luas m2 & grosir otomatis, pemisahan stok fisik vs terpesan, Surat Jalan bertahap multi-trip, gerbang plafon bon mandor, retur sisa proyek, pelacak /lacak, serta PIN STAFF/ADMIN PBKDF2-HMAC-SHA256."
     }
   ]
 }
